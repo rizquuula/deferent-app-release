@@ -22,14 +22,14 @@ GitHub counts each release file download, including installers, update files, an
 
 ## Downloads
 
-[Deferent v2.0.7](https://github.com/rizquuula/deferent-app-release/releases/tag/v2.0.7) is the latest stable release for macOS (Apple Silicon) and Linux x64. The latest Windows x64 installer is [Deferent v2.0.5](https://github.com/rizquuula/deferent-app-release/releases/tag/v2.0.5).
+[Deferent v2.0.8](https://github.com/rizquuula/deferent-app-release/releases/tag/v2.0.8) is the latest stable release for macOS (Apple Silicon), Linux x64, and Windows 11 x64. The [Windows download page](https://github.com/rizquuula/deferent-app-release/blob/main/updates/windows.md) tracks the current Windows installer and its checksum.
 
 | System | File |
 | --- | --- |
-| Linux x64, Debian or Ubuntu | [`Deferent_2.0.7_amd64.deb`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.7/Deferent_2.0.7_amd64.deb) |
-| Linux x64, AppImage | [`Deferent_2.0.7_amd64.AppImage`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.7/Deferent_2.0.7_amd64.AppImage) |
-| macOS, Apple Silicon | [`Deferent_2.0.7_aarch64.dmg`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.7/Deferent_2.0.7_aarch64.dmg) |
-| Windows 11 x64 | [`Deferent_2.0.5_x64-setup.exe`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.5/Deferent_2.0.5_x64-setup.exe) |
+| Linux x64, Debian or Ubuntu | [`Deferent_2.0.8_amd64.deb`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_amd64.deb) |
+| Linux x64, AppImage | [`Deferent_2.0.8_amd64.AppImage`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_amd64.AppImage) |
+| macOS, Apple Silicon | [`Deferent_2.0.8_aarch64.dmg`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_aarch64.dmg) |
+| Windows 11 x64 | [`Deferent_2.0.8_x64-setup.exe`](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_x64-setup.exe) |
 
 [Verify your installer](#check-the-download) before running it. Older ClaudePlay releases use the `ClaudePlay_` prefix.
 
@@ -42,10 +42,10 @@ GitHub counts each release file download, including installers, update files, an
 
 ## Check the download
 
-Save the matching `SHA256SUMS.txt` beside your installer, then run the command for your system in that folder.
+Save the matching checksum file beside your installer, then run the command for your system in that folder.
 
-- macOS and Linux v2.0.7 — [SHA256SUMS.txt](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.7/SHA256SUMS.txt)
-- Windows v2.0.5 — [SHA256SUMS.txt](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.5/SHA256SUMS.txt)
+- macOS and Linux v2.0.8 — [SHA256SUMS.txt](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/SHA256SUMS.txt)
+- Windows v2.0.8 — [SHA256SUMS.windows-x86_64.txt](https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/SHA256SUMS.windows-x86_64.txt)
 
 **Linux**
 
@@ -62,10 +62,10 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 **Windows (PowerShell)**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Deferent_2.0.5_x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Deferent_2.0.8_x64-setup.exe'
 ```
 
-The Linux and macOS commands should report `OK` for your installer. On Windows, the returned hash must match the entry for that installer in `SHA256SUMS.txt`.
+The Linux and macOS commands should report `OK` for your installer. On Windows, the returned hash must match the entry for that installer in `SHA256SUMS.windows-x86_64.txt`.
 
 ## Install
 
@@ -74,14 +74,14 @@ For the Linux commands, open a terminal in the folder where you saved the instal
 **Linux (.deb)**
 
 ```bash
-sudo apt install "./Deferent_2.0.7_amd64.deb"
+sudo apt install "./Deferent_2.0.8_amd64.deb"
 ```
 
 **Linux (AppImage)**
 
 ```bash
-chmod +x "Deferent_2.0.7_amd64.AppImage"
-"./Deferent_2.0.7_amd64.AppImage"
+chmod +x "Deferent_2.0.8_amd64.AppImage"
+"./Deferent_2.0.8_amd64.AppImage"
 ```
 
 **macOS (.dmg)**
@@ -90,7 +90,7 @@ Open the `.dmg` and drag Deferent to Applications. The app has a Developer ID si
 
 **Windows (NSIS .exe)**
 
-Run `Deferent_2.0.5_x64-setup.exe` to install Deferent for your Windows account. If Microsoft Edge Evergreen WebView2 is missing, setup downloads it from Microsoft and requires internet access. The installer has no Windows publisher signature, so SmartScreen may warn. Deferent verifies a separate signature for in-app updates.
+Run `Deferent_2.0.8_x64-setup.exe` to install Deferent for your Windows account. If Microsoft Edge Evergreen WebView2 is missing, setup downloads it from Microsoft and requires internet access. The installer has no Windows publisher signature, so SmartScreen may warn. Deferent verifies a separate signature for in-app updates.
 
 When upgrading manually, choose **Do not uninstall** if setup asks. This preserves your legacy data. The older uninstaller can remove the legacy profile if you select **Delete the application data**.
 
@@ -106,15 +106,15 @@ Web access is off by default. On the desktop, open **Settings → Web access**, 
 
 To pair multiple browser profiles with the same link, select **Reusable pairing link → Create link**. The link works until you select **Replace link** or **Revoke link**. Paired browsers keep access and can be revoked individually.
 
-In v2.0.7, paired browsers can preview supported files linked in Hub replies from any eligible project registered on the macOS or Linux server, including projects registered through **Add project** in Web Access. Confirm each file with **Preview file**. Static HTML opens in a sandbox. Files on SSH hosts remain outside the scope of Web Access previews.
+In v2.0.7, paired browsers can preview supported files linked in Hub replies from any eligible project registered on the macOS or Linux server, including projects registered through **Add project** in Web Access. Confirm each file with **Preview file**. Static HTML opens in a sandbox. Starting with v2.0.8, paired browsers can also preview supported files in trusted Linux SSH projects when the project machine has Python 3 and standard `/proc` support.
 
 ## Updates
 
 Open **About** (the ⓘ button in the title bar) to check for and install signed in-app updates. Select **Restart now** when prompted. If you need to update manually, choose the package for your platform under [Downloads](#downloads) and follow the [installation steps](#install). To upgrade an AppImage, replace the old file with the new executable. See the [release notes](https://github.com/rizquuula/deferent-app-release/releases) for changes in each version.
 
-The dedicated Windows download page and update feed will become available after the first manual Windows publish. Until then, use the v2.0.5 installer and checksum above. Deferent v2.0.3–v2.0.5 for Windows still checks the shared update manifest, so **About** may show an error or offer no update while the latest release contains only macOS and Linux builds.
+Deferent v2.0.3–v2.0.5 for Windows checks the shared update manifest, so **About** may show an error or offer no update. Get the current installer and checksum from the [Windows download page](https://github.com/rizquuula/deferent-app-release/blob/main/updates/windows.md). The [v2.0.5 release](https://github.com/rizquuula/deferent-app-release/releases/tag/v2.0.5) still has its original installer and checksum.
 
-When a newer Windows installer is published, compare its SHA-256 hash with `SHA256SUMS.windows-x86_64.txt` from that release. Run the verified installer once over your existing installation and choose **Do not uninstall** if prompted. After that upgrade, **About** checks the dedicated Windows update feed.
+For the one-time Windows upgrade, compare the new installer’s SHA-256 hash with `SHA256SUMS.windows-x86_64.txt` from that release. Run the verified installer once over your existing installation and choose **Do not uninstall** if prompted. After that upgrade, **About** checks the dedicated Windows update feed.
 
 Select **About → Licenses** to view third-party licenses.
 
