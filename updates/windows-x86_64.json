@@ -1,0 +1,16 @@
+{
+  "version": "2.0.8",
+  "notes": "### Added\n\n- Delete finished Worker sessions from Hub history with **Delete session** or by asking the Hub to delete a specific session. Saved transcripts and project files are kept.\n- In Web Access, paired browsers can preview supported files, including static HTML, in trusted Linux SSH projects. The project machine needs Python 3 and standard `/proc` support. Hub links relayed from a verified Worker can identify the originating project or worktree when several machines use the same path.\n- Web Access shows the Deferent icon in browser tabs.\n\n### Fixed\n\n- When a Hub link is blocked from opening in the desktop preview, use **Open in browser** to open it in your default browser.\n\n## Install\n\n- **Linux (.deb)**: `sudo apt install ./Deferent_2.0.8_amd64.deb`\n- **Linux (AppImage)**: run `chmod +x` on the `.AppImage` file, then run it.\n- **macOS (.dmg, Apple Silicon, signed and notarized)**: open the `.dmg` and drag Deferent to Applications.\n- **Windows (x64)**: use the [Windows download page](https://github.com/rizquuula/deferent-app-release/blob/main/updates/windows.md) for the installer and its checksum. Until the first manual build is available, use the [v2.0.5 installer](https://github.com/rizquuula/deferent-app-release/releases/tag/v2.0.5).\n\nCheck the Linux and macOS files with SHA256SUMS.txt.\n\nDeferent uses the coding CLI you select, such as Codex or Claude Code. © 2026 Lyralabs ID. Not affiliated with Anthropic.",
+  "pub_date": "2026-11-29T16:42:20Z",
+  "source_commit": "4b2853f4cbff594fc45fcfb78b48201ccb28dbbe",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTc0dhVEdBVms2ZzR6Vks1SEp3SXRnaWxGOUx4WDlTT005amhNYTBnVGR4R1lyQTM5NCtORVlobjZ1UGxncmxHYXZFSEdPODY5K21wWHROYlBLYWxMdzZ0ckx1ZkMyRXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyODU2CWZpbGU6RGVmZXJlbnRfMi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC44Ci9SYy9MTmNWcnlOUnV0REx2N0JmSGppREZ1V1Axd1ZKRVQxYm5jNDArb2xaNUdkdDRGaVkybjhXQ0dTZVNUUUJ1bGNZR2tJWURod2d3VzkxOGQzYURRPT0K"
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/rizquuula/deferent-app-release/releases/download/v2.0.8/Deferent_2.0.8_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTc0dhVEdBVms2ZzR6Vks1SEp3SXRnaWxGOUx4WDlTT005amhNYTBnVGR4R1lyQTM5NCtORVlobjZ1UGxncmxHYXZFSEdPODY5K21wWHROYlBLYWxMdzZ0ckx1ZkMyRXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcyODU2CWZpbGU6RGVmZXJlbnRfMi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC44Ci9SYy9MTmNWcnlOUnV0REx2N0JmSGppREZ1V1Axd1ZKRVQxYm5jNDArb2xaNUdkdDRGaVkybjhXQ0dTZVNUUUJ1bGNZR2tJWURod2d3VzkxOGQzYURRPT0K"
+    }
+  }
+}
